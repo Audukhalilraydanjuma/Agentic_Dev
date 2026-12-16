@@ -1,0 +1,88 @@
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Task 1: Navigation Bar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    z-index: 1000;
+}
+
+/* Task 2: Product Cards Container */
+.cards {
+    margin-top: 100px;
+    text-align: center;
+}
+
+/* Individual Product Card */
+.card {
+    display: inline-block;
+    position: relative;
+    width: 250px;
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    background-color: white;
+    box-sizing: border-box;
+    vertical-align: top;
+}
+
+/* Product Images */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Product Names */
+.card h3 {
+    color: black;
+}
+
+/* Product Prices */
+.card p {
+    color: green;
+    font-weight: bold;
+}
+
+/* Add to Cart Button */
+.card button {
+    background-color: black;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Task 3: Discount Badge */
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+}
+
+/* Task 4: Floating WhatsApp Button */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: green;
+    color: white;
+    padding: 12px 18px;
+    text-decoration: none;
+    border-radius: 25px;
+    z-index: 1001;
+}
