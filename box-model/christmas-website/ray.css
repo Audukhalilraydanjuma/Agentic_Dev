@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: green;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    width: 100%;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+.logo {
+    color: gold;
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 8%;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.content {
+    max-width: 550px;
+}
+
+.content h1 {
+    color: gold;
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.content h2 {
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+.content p {
+    line-height: 1.8;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #d90429;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.4s;
+}
+
+btn:hover {
+    background-color: gold;
+    color: #002b20;
+    transform: scale(1.1);
+}
+
+.tree {
+    font-size: 180px;
+    animation: bounce 2s infinite alternate;
+}
+
+@keyframes bounce {
+    from {
+        trasform: translateY(0)
+    }
+    to {
+        transform: translateY(-20px);
+    }
+}
+
+footerv {
+    text-align: center;
+    padding: 20px;
+    color: golg;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .content h1 {
+        font-size: 38px;
+    }
+
+    .tree {
+        font-size: 130px;
+    }
+}

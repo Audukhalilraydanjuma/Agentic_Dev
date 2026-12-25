@@ -1,0 +1,36 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    width: 100%;
+    min-height: 100px;
+    background-color: black;
+    color:white;
+}
+
+.logo {
+    font-size: 25px;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav ul li a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 12px 20px;
+    border-radius: 10px;
+    background-color: blueviolet;
+    border: 2px solid white;
+}
+
+.nav ul li a:hover {
+    background-color: brown;
+    color: darkgreen;
+}
